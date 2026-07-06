@@ -12,7 +12,11 @@ This project applies \*\*Logistic Regression\*\* to predict the presence of hear
 
 The goal is to understand the complete \*\*Machine Learning pipeline\*\* and compare:
 
+
+
 \- A single-feature model (Cholesterol only)
+
+
 
 \- A multi-feature model (all available features)
 
@@ -28,21 +32,39 @@ The goal is to understand the complete \*\*Machine Learning pipeline\*\* and com
 
 The dataset contains medical attributes such as:
 
+
+
 \- Age
+
+
 
 \- Sex
 
+
+
 \- Blood Pressure
+
+
 
 \- Cholesterol
 
+
+
 \- Chest Pain Type
+
+
 
 \- Maximum Heart Rate
 
+
+
 \- Exercise Induced Angina
 
+
+
 \- ST Depression
+
+
 
 \- Thallium Test results
 
@@ -50,11 +72,17 @@ The dataset contains medical attributes such as:
 
 \*\*Target Variable:\*\*
 
-\- Heart Disease  
 
-&#x20; - 1 → Presence  
 
-&#x20; - 0 → Absence  
+\- Heart Disease
+
+
+
+\- 1 → Presence
+
+
+
+\- 0 → Absence
 
 
 
@@ -70,17 +98,27 @@ The project follows these steps:
 
 
 
-1\. Data Collection  
+1\. Data Collection
 
-2\. Data Cleaning  
 
-3\. Feature Engineering  
 
-4\. Model Selection (Logistic Regression)  
+2\. Data Cleaning
 
-5\. Model Training  
 
-6\. Model Evaluation  
+
+3\. Feature Engineering
+
+
+
+4\. Model Selection (Logistic Regression)
+
+
+
+5\. Model Training
+
+
+
+6\. Model Evaluation
 
 
 
@@ -94,7 +132,11 @@ The project follows these steps:
 
 \### Task 1: Single Feature Model
 
+
+
 \- Feature: Cholesterol only
+
+
 
 \- Goal: Predict heart disease using one biomarker
 
@@ -102,7 +144,11 @@ The project follows these steps:
 
 \### Task 2: Multiple Feature Model
 
+
+
 \- Features: All available attributes
+
+
 
 \- Goal: Improve prediction accuracy using full dataset
 
@@ -116,17 +162,27 @@ The project follows these steps:
 
 
 
-| Metric      | Task 1 (Cholesterol only) | Task 2 (All features) |
+| Metric | Task 1 (Cholesterol only) | Task 2 (All features) |
+
+
 
 |------------|--------------------------|------------------------|
 
-| Accuracy   | \~0.57                    | \~0.85                  |
 
-| Precision  | \~0.57                    | \~0.78                  |
 
-| Recall     | \~0.16                    | \~0.91                  |
+| Accuracy | \~0.57 | \~0.85 |
 
-| F1-score   | \~0.25                    | \~0.84                  |
+
+
+| Precision | \~0.57 | \~0.78 |
+
+
+
+| Recall | \~0.16 | \~0.91 |
+
+
+
+| F1-score | \~0.25 | \~0.84 |
 
 
 
@@ -140,9 +196,15 @@ The project follows these steps:
 
 \- Task 2 significantly outperforms Task 1
 
+
+
 \- Using multiple features improves model learning
 
+
+
 \- Cholesterol alone is not enough for accurate prediction
+
+
 
 \- Recall improves greatly in multi-feature model (important for medical diagnosis)
 
@@ -158,7 +220,11 @@ The project follows these steps:
 
 \- Confusion Matrix (Task 1 \& Task 2)
 
+
+
 \- Sigmoid Curve (Task 1)
+
+
 
 \- Performance Comparison Bar Chart
 
